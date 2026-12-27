@@ -1,0 +1,53 @@
+{
+  "name": "localmetaclean-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.wangbohua2942/localmetaclean-mcp",
+  "description": "Local, zero-upload MCP server for inspecting and losslessly stripping MP4, MOV, and M4V video metadata (GPS, device tags, timestamps, XMP/C2PA) with stco/co64 chunk offset re-indexing.",
+  "type": "module",
+  "bin": {
+    "localmetaclean-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "start": "node dist/index.js",
+    "test": "node --test test/mcp.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mp4",
+    "mov",
+    "metadata-remover",
+    "privacy",
+    "exif",
+    "isobmff",
+    "c2pa",
+    "claude-code",
+    "cursor"
+  ],
+  "author": "Bohua Wang (https://localmetaclean.com)",
+  "homepage": "https://localmetaclean.com/remove-metadata-from-video/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wangbohua2942/localmetaclean-mcp.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.24.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
