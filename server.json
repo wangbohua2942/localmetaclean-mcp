@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.wangbohua2942/localmetaclean-mcp",
   "title": "LocalMetaClean Video Metadata MCP",
-  "description": "Local stdio MCP server to inspect and losslessly strip MP4/MOV/M4V metadata (GPS, device tags, timestamps, XMP/C2PA) with zero uploads.",
+  "description": "Local stdio MCP server to inspect and strip MP4/MOV/M4V metadata with zero uploads.",
   "version": "0.1.0",
   "websiteUrl": "https://localmetaclean.com/remove-metadata-from-video/",
   "repository": {
