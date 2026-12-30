@@ -1,5 +1,7 @@
 # localmetaclean-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wangbohua2942-localmetaclean-mcp-ad6c25a1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wangbohua2942-localmetaclean-mcp-ad6c25a1)
+
 Local, zero-upload Model Context Protocol (`stdio`) server for inspecting and losslessly stripping hidden metadata from `MP4`, `MOV`, and `M4V` videos—without `ffmpeg.wasm`, cloud uploads, API keys, or re-encoding.
 
 Powered by the MIT-licensed [`mp4-atom-stripper`](https://github.com/wangbohua2942/mp4-atom-stripper) ISO BMFF engine.
